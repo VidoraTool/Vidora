@@ -1,0 +1,115 @@
+{
+  "manifest_version": 3,
+
+  "name": "Vidora",
+  "short_name": "Vidora",
+
+  "version": "1.0.0",
+
+  "description": "Vidora - Free Creator Toolkit for YouTube.",
+
+  "author": "Vidora Team",
+
+  "homepage_url": "https://vidoratool.github.io",
+
+  "default_locale": "en",
+
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "96": "icons/icon96.png",
+    "128": "icons/icon128.png"
+  },
+
+  "permissions": [
+    "storage",
+    "tabs",
+    "activeTab",
+    "scripting",
+    "downloads",
+    "notifications",
+    "clipboardWrite",
+    "contextMenus",
+    "alarms"
+  ],
+
+  "host_permissions": [
+    "https://*.youtube.com/*",
+    "https://youtube.com/*",
+    "https://m.youtube.com/*",
+    "https://i.ytimg.com/*",
+    "https://yt3.ggpht.com/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "action": {
+    "default_title": "Vidora",
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "96": "icons/icon96.png",
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.youtube.com/*",
+        "https://youtube.com/*",
+        "https://m.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "css/global.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "commands": {
+    "toggle-sidebar": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+V"
+      },
+      "description": "Toggle Vidora Sidebar"
+    }
+  },
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "sidebar/*",
+        "popup/*",
+        "css/*",
+        "assets/*",
+        "icons/*"
+      ],
+      "matches": [
+        "https://*.youtube.com/*",
+        "https://youtube.com/*",
+        "https://m.youtube.com/*"
+      ]
+    }
+  ],
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vidora@vidora.app",
+      "strict_min_version": "128.0"
+    }
+  },
+
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  }
+}

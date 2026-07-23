@@ -1,0 +1,474 @@
+/******************************************************************************
+ * Vidora
+ * Sidebar Styles
+ * Version: 1.0.0
+ ******************************************************************************/
+
+
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+
+#vidora-sidebar,
+#vidora-sidebar * {
+
+    box-sizing: border-box;
+
+    font-family:
+        Inter,
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        sans-serif;
+
+}
+
+
+/* ==========================================================================
+   Main Container
+   ========================================================================== */
+
+#vidora-sidebar {
+
+    position: fixed;
+
+    top: 0;
+
+    right: 0;
+
+    width: 380px;
+
+    height: 100vh;
+
+    background: #0f172a;
+
+    color: #ffffff;
+
+    z-index: 999999;
+
+    overflow-y: auto;
+
+    padding: 16px;
+
+    border-left: 1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+        -10px 0 30px rgba(0,0,0,0.35);
+
+}
+
+
+
+/* Scrollbar */
+
+#vidora-sidebar::-webkit-scrollbar {
+
+    width: 8px;
+
+}
+
+
+#vidora-sidebar::-webkit-scrollbar-thumb {
+
+    background: #334155;
+
+    border-radius: 10px;
+
+}
+
+
+
+/* ==========================================================================
+   Header
+   ========================================================================== */
+
+
+.vidora-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.brand {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+}
+
+
+
+.logo {
+
+    width: 42px;
+
+    height: 42px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    font-size:20px;
+
+}
+
+
+
+.brand-text h1 {
+
+    margin:0;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+
+
+.brand-text span {
+
+    font-size:12px;
+
+    color:#94a3b8;
+
+}
+
+
+
+.icon-button {
+
+
+    width:34px;
+
+    height:34px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#1e293b;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+
+
+.icon-button:hover {
+
+    background:#334155;
+
+}
+
+
+
+/* ==========================================================================
+   Cards
+   ========================================================================== */
+
+
+.card {
+
+    background:#1e293b;
+
+    border-radius:16px;
+
+    padding:16px;
+
+    margin-bottom:14px;
+
+    border:
+
+        1px solid rgba(255,255,255,0.05);
+
+}
+
+
+
+.card h2 {
+
+    margin:0 0 12px 0;
+
+    font-size:15px;
+
+    color:#cbd5e1;
+
+}
+
+
+
+/* ==========================================================================
+   Video Info
+   ========================================================================== */
+
+
+#video-title {
+
+    font-size:15px;
+
+    font-weight:600;
+
+    line-height:1.4;
+
+}
+
+
+
+.meta {
+
+    margin-top:8px;
+
+    color:#94a3b8;
+
+    font-size:13px;
+
+}
+
+
+
+/* ==========================================================================
+   SEO Score
+   ========================================================================== */
+
+
+.score-container {
+
+    text-align:center;
+
+}
+
+
+
+.score {
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    background:#2563eb;
+
+}
+
+
+
+.score-label {
+
+    margin-top:10px;
+
+    color:#94a3b8;
+
+}
+
+
+
+/* ==========================================================================
+   Analysis List
+   ========================================================================== */
+
+
+.analysis-list {
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+
+
+.analysis-list li {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:10px 0;
+
+    border-bottom:
+
+        1px solid rgba(255,255,255,0.05);
+
+}
+
+
+
+.analysis-list li:last-child {
+
+    border-bottom:none;
+
+}
+
+
+
+.analysis-list span:last-child {
+
+    font-weight:700;
+
+}
+
+
+
+/* ==========================================================================
+   Thumbnail
+   ========================================================================== */
+
+
+#thumbnail-preview {
+
+    width:100%;
+
+    border-radius:12px;
+
+    display:block;
+
+    background:#020617;
+
+}
+
+
+
+/* ==========================================================================
+   Notes
+   ========================================================================== */
+
+
+#video-notes {
+
+    width:100%;
+
+    min-height:100px;
+
+    resize:vertical;
+
+    background:#0f172a;
+
+    border:
+
+        1px solid #334155;
+
+    border-radius:10px;
+
+    padding:12px;
+
+    color:white;
+
+    outline:none;
+
+}
+
+
+
+#video-notes:focus {
+
+    border-color:#2563eb;
+
+}
+
+
+
+.primary-button {
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+}
+
+
+
+.primary-button:hover {
+
+    background:#1d4ed8;
+
+}
+
+
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+
+.vidora-footer {
+
+    text-align:center;
+
+    color:#64748b;
+
+    font-size:12px;
+
+    padding:15px 0;
+
+}
+
+
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+
+@media(max-width:600px) {
+
+
+    #vidora-sidebar {
+
+        width:100%;
+
+    }
+
+
+}
